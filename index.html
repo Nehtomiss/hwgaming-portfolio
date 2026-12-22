@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HW GAMING — игры для онлайн-казино под ключ</title>
+<meta name="description" content="HW GAMING — студия разработки игр для iGaming: HTML5-слоты, crash, рулетка, блэкджек, лобби, турниры и Telegram Mini Apps. Новогоднее предложение: −20% на разработку до 31 декабря.">
+<meta property="og:title" content="HW GAMING — игры для онлайн-казино под ключ">
+<meta property="og:description" content="Слоты, crash, столы, лобби, турниры и Telegram Mini Apps. От идеи до играбельного прототипа за 7 дней.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/case01.png">
+<meta name="theme-color" content="#070A09">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="img/case01.png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+<noscript><style>.pre{display:none}.reveal{opacity:1;transform:none}.ch{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+
+<!-- прелоадер: занавес с логотипом -->
+<div class="pre" id="pre" aria-hidden="true">
+  <div class="pre-in">
+    <svg class="pre-logo" viewBox="0 0 48 48" fill="none">
+      <rect class="pl-frame" x="1.5" y="1.5" width="45" height="45" rx="11" stroke="currentColor" stroke-width="1.6"/>
+      <path class="pl-hw" d="M10.5 15v18M10.5 24h9.5M20 15v18M25 15l4 18 5.5-13.5 5.5 13.5 4-18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div class="pre-name">HW GAMING</div>
+    <div class="pre-line"><i></i></div>
+  </div>
+</div>
+
+<div class="spot" id="spot" aria-hidden="true"></div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#top" aria-label="HW GAMING — наверх">
+      <svg class="logo-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="45" height="45" rx="11" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M10.5 15v18M10.5 24h9.5M20 15v18M25 15l4 18 5.5-13.5 5.5 13.5 4-18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-t">HW GAMING</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Разделы">
+      <a href="#cases">Кейсы</a>
+      <a href="#services">Услуги</a>
+      <a href="#process">Процесс</a>
+      <a href="#demo">Демо</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a class="btn btn-gold btn-sm hdr-cta" href="https://t.me/HWLUXE?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82." target="_blank" rel="noopener">Написать</a>
+    <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav">
+      <i></i><i></i><i></i>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <canvas class="fx" id="fx" aria-hidden="true"></canvas>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <div class="hero-tag"><i></i>Разработка игр для iGaming</div>
+      <h1 id="h1">
+        <span class="line">Игры для онлайн-казино</span>
+        <span class="line"><em>под ключ</em></span>
+      </h1>
+      <p class="lead">Слоты, краш-игры, столы, лобби, турниры и Telegram Mini Apps. Математика, дизайн и код — в одних руках: от идеи до играбельного прототипа за 7 дней.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="https://nehtomiss.github.io/hwgaming-demo/" target="_blank" rel="noopener">Открыть демо-казино<span class="arr">↗</span></a>
+        <a class="btn btn-line" href="#contact">Обсудить проект</a>
+      </div>
+      <a class="ny-pill" href="#ny"><i></i>Новогоднее предложение: −20% на разработку до 31 декабря</a>
+    </div>
+    <div class="hero-art" id="heroArt" aria-hidden="true">
+      <div class="stage3d" id="stage">
+        <div class="ring" id="ring">
+          <figure class="rc" style="--i:0"><img src="img/case01.png" alt="" width="1080" height="1350"></figure>
+          <figure class="rc" style="--i:1"><img src="img/case02.png" alt="" width="1080" height="1350"></figure>
+          <figure class="rc" style="--i:2"><img src="img/case04.png" alt="" width="1080" height="1350"></figure>
+          <figure class="rc" style="--i:3"><img src="img/case03.png" alt="" width="1080" height="1350"></figure>
+          <figure class="rc" style="--i:4"><img src="img/case05.png" alt="" width="1080" height="1350"></figure>
+          <figure class="rc" style="--i:5"><img src="img/case07.png" alt="" width="1080" height="1350"></figure>
+          <figure class="rc" style="--i:6"><img src="img/case08.png" alt="" width="1080" height="1350"></figure>
+          <figure class="rc" style="--i:7"><img src="img/case10.png" alt="" width="1080" height="1350"></figure>
+        </div>
+        <div class="podium"></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <dl class="stats">
+      <div class="stat"><dt><span data-count="3" data-suffix="+">3+</span></dt><dd>года коммерческой разработки в iGaming</dd></div>
+      <div class="stat"><dt><span data-count="10">10</span></dt><dd>игровых режимов — от слота до турнира</dd></div>
+      <div class="stat"><dt><span data-count="10" data-suffix=" млн">10 млн</span></dt><dd>спинов в симуляциях математики</dd></div>
+      <div class="stat"><dt><span data-count="7" data-suffix=" дней">7 дней</span></dt><dd>от идеи до играбельного прототипа</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marq" aria-hidden="true">
+  <div class="marq-track">
+    <div class="marq-grp">
+      <span>HTML5-слоты</span><i>◆</i><span>Crash</span><i>◆</i><span>Рулетка</span><i>◆</i><span>Блэкджек</span><i>◆</i><span>Лобби</span><i>◆</i><span>Турниры</span><i>◆</i><span>Telegram Mini Apps</span><i>◆</i><span>Provably fair</span><i>◆</i>
+    </div>
+    <div class="marq-grp">
+      <span>HTML5-слоты</span><i>◆</i><span>Crash</span><i>◆</i><span>Рулетка</span><i>◆</i><span>Блэкджек</span><i>◆</i><span>Лобби</span><i>◆</i><span>Турниры</span><i>◆</i><span>Telegram Mini Apps</span><i>◆</i><span>Provably fair</span><i>◆</i>
+    </div>
+  </div>
+</div>
+
+<!-- НОВОГОДНЕЕ ПРЕДЛОЖЕНИЕ -->
+<section class="sec ny" id="ny">
+  <div class="wrap">
+    <div class="ny-card reveal">
+      <svg class="garland" viewBox="0 0 600 44" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 4 C90 36 190 36 300 12 S510 36 600 6" fill="none" stroke="rgba(212,175,106,.45)" stroke-width="1.4"/>
+        <circle cx="48" cy="24" r="4.5" style="--d:0s"/><circle cx="118" cy="30" r="4.5" style="--d:.35s"/>
+        <circle cx="188" cy="28" r="4.5" style="--d:.7s"/><circle cx="258" cy="18" r="4.5" style="--d:1.05s"/>
+        <circle cx="330" cy="16" r="4.5" style="--d:1.4s"/><circle cx="398" cy="27" r="4.5" style="--d:1.75s"/>
+        <circle cx="466" cy="30" r="4.5" style="--d:2.1s"/><circle cx="534" cy="22" r="4.5" style="--d:2.45s"/>
+      </svg>
+      <div class="ny-in">
+        <div class="ny-copy">
+          <div class="eyebrow">Новогоднее предложение</div>
+          <h2 class="ny-h">−20% на разработку <em>до 31 декабря</em></h2>
+          <p>Стартуем до Нового года — фиксируем скидку и цену в договоре. Объём, сроки и стоимость согласуем до начала работ. Оплата 50/50, исходники и документация передаются вам.</p>
+          <div class="ny-cta">
+            <a class="btn btn-gold" href="https://t.me/HWLUXE?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D1%84%D0%B8%D0%BA%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5%20%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%B8%20%D1%81%D0%BA%D0%B8%D0%B4%D0%BA%D1%83%20%E2%88%9220%25." target="_blank" rel="noopener">Зафиксировать условия</a>
+          </div>
+        </div>
+        <div class="ny-timer">
+          <div class="eyebrow">До Нового года осталось</div>
+          <div class="timer" id="nyTimer">
+            <div class="t-cell"><b data-t="d">00</b><span>дней</span></div>
+            <div class="t-cell"><b data-t="h">00</b><span>часов</span></div>
+            <div class="t-cell"><b data-t="m">00</b><span>минут</span></div>
+            <div class="t-cell"><b data-t="s">00</b><span>секунд</span></div>
+          </div>
+          <ul class="ny-pts">
+            <li>Скидка −20% на всю смету</li>
+            <li>Цена и объём — в договоре</li>
+            <li>Оплата 50/50, работаем по ИП</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- КЕЙСЫ -->
+<section class="sec" id="cases">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="eyebrow">Портфолио, 2025—2026</div>
+        <h2>Кейсы</h2>
+      </div>
+      <p class="sec-sub">Десять проектов в разных жанрах и стилях. У каждого своя механика, математика и визуальный язык — от египетского слота до карточной колоды.</p>
+    </div>
+
+    <div class="filters reveal" role="group" aria-label="Фильтр кейсов">
+      <button class="f is-on" data-f="all" type="button">Все</button>
+      <button class="f" data-f="slot" type="button">Слоты</button>
+      <button class="f" data-f="instant" type="button">Instant</button>
+      <button class="f" data-f="table" type="button">Столы</button>
+      <button class="f" data-f="mini" type="button">Mini App</button>
+      <button class="f" data-f="tour" type="button">Турниры</button>
+      <button class="f" data-f="web" type="button">Веб</button>
+    </div>
+
+    <div class="grid" id="grid">
+
+      <article class="case tilt reveal" data-cat="slot">
+        <button class="case-img" type="button" data-full="img/case01.png" data-cap="Vault of Ra — слот 5×3, 10 линий">
+          <img src="img/case01.png" alt="Vault of Ra — слот 5×3 в египетском стиле" width="1080" height="1350" loading="lazy">
+        </button>
+        <div class="case-body">
+          <div class="case-tag">Слот, 5×3, 10 линий</div>
+          <h3>Vault of Ra</h3>
+          <p>Фриспины с растущим множителем до ×10, bonus buy ×100. RTP 96.1%, hit rate 24% — проверено на 10 млн спинов.</p>
+          <ul class="chips"><li>RTP 96.1%</li><li>множитель ×10</li><li>bonus buy</li></ul>
+        </div>
+      </article>
+
+      <article class="case tilt reveal" data-cat="instant">
+        <button class="case-img" type="button" data-full="img/case02.png" data-cap="AVIA Crash — краш-игра с лентой ставок">
+          <img src="img/case02.png" alt="AVIA Crash — краш-игра с графиком и лентой ставок" width="1080" height="1350" loading="lazy">
+        </button>
+        <div class="case-body">
+          <div class="case-tag">Crash, live</div>
+          <h3>AVIA Crash</h3>
+          <p>Раунды 5–30 секунд, auto-cashout, лента ставок в реальном времени. Честность — hash + seed.</p>
+          <ul class="chips"><li>5–30 секунд</li><li>auto-cashout</li><li>provably fair</li></ul>
+        </div>
+      </article>
+
+      <article class="case tilt reveal" data-cat="table">
+        <button class="case-img" type="button" data-full="img/case03.png" data-cap="Royale 21 — блэкджек на 6 колод">
+          <img src="img/case03.png" alt="Royale 21 — стол блэкджека с картами и фишками" width="1080" height="1350" loading="lazy">
+        </button>
+        <div class="case-body">
+          <div class="case-tag">Блэкджек, 6 колод</div>
+          <h3>Royale 21</h3>
+          <p>S17, выплата 3:2, сплит и дабл, 3D-переворот карт, фишки, колода-шуз.</p>
+          <ul class="chips"><li>edge ~0.5%</li><li>3:2</li><li>6 колод</li></ul>
+        </div>
+      </article>
+
+      <article class="case tilt reveal" data-cat="table">
+        <button class="case-img" type="button" data-full="img/case04.png" data-cap="Roulette Pro — европейская рулетка, 37 чисел">
+          <img src="img/case04.png" alt="Roulette Pro — колесо европейской рулетки и сетка ставок" width="1080" height="1350" loading="lazy">
+        </button>
+        <div class="case-body">
+          <div class="case-tag">Рулетка, 37 чисел</div>
+          <h3>Roulette Pro</h3>
+          <p>Европейская рулетка: все ставки от straight до дюжин, колесо из 37 секторов, история 24 раундов.</p>
+          <ul class="chips"><li>edge 2.7%</li><li>37 чисел</li><li>24 раунда</li></ul>
+        </div>
+      </article>
+
+      <article class="case tilt reveal" data-cat="mini">
+        <button class="case-img" type="button" data-full="img/case05.png" data-cap="Daily Spin — бонус-колесо в Telegram Mini App">
+          <img src="img/case05.png" alt="Daily Spin — Telegram Mini App с бонус-колесом" width="1080" height="1350" loading="lazy">
+        </button>
+        <div class="case-body">
+          <div class="case-tag">Telegram Mini App</div>
+          <h3>Daily Spin</h3>
+          <p>Бонус-колесо, ежедневная серия и миссии прямо в Telegram — вход в один тап.</p>
+          <ul class="chips"><li>8 секторов</li><li>серия дней</li><li>Telegram</li></ul>
+        </div>
+      </article>
+
+      <article class="case tilt reveal" data-cat="instant">
+        <button class="case-img" type="button" data-full="img/case06.png" data-cap="Mines, Plinko и Dice — instant-игры">
+          <img src="img/case06.png" alt="Mines, Plinko и Dice — экраны instant-игр" width="1080" height="1350" loading="lazy">
+        </button>
+        <div class="case-body">
+          <div class="case-tag">Instant-игры</div>
+          <h3>Mines, Plinko и Dice</h3>
+          <p>Быстрые раунды, авто-игра, provably fair. Множители Plinko от 0.2× до 10×.</p>
+          <ul class="chips"><li>3 игры</li><li>provably fair</li><li>авто-игра</li></ul>
+        </div>
+      </article>
+
+      <article class="case tilt reveal" data-cat="tour">
+        <button class="case-img" type="button" data-full="img/case07.png" data-cap="Зимний турнир — лидерборд в реальном времени">
+          <img src="img/case07.png" alt="Зимний турнир — таблица лидеров и прогресс-бар" width="1080" height="1350" loading="lazy">
+        </button>
+        <div class="case-body">
+          <div class="case-tag">Турнир, лидерборд</div>
+          <h3>Зимний турнир</h3>
+          <p>Призовой фонд, рейтинг в реальном времени, таймер и прогресс-бар до следующего места.</p>
+          <ul class="chips"><li>live-рейтинг</li><li>таймер</li><li>призовой фонд</li></ul>
+        </div>
+      </article>
+
+      <article class="case tilt reveal" data-cat="web">
+        <button class="case-img" type="button" data-full="img/case08.png" data-cap="Лобби казино — витрина игр">
+          <img src="img/case08.png" alt="Лобби казино — сайдбар, категории и карточки игр" width="1080" height="1350" loading="lazy">
+        </button>
+        <div class="case-body">
+          <div class="case-tag">Лобби, витрина игр</div>
+          <h3>Лобби казино</h3>
+          <p>Категории, поиск, «популярное» и «новое», бейджи NEW / TOP / LIVE, быстрый старт за один тап.</p>
+          <ul class="chips"><li>поиск</li><li>фильтры</li><li>бейджи</li></ul>
+        </div>
+      </article>
+
+      <article class="case tilt reveal" data-cat="web">
+        <button class="case-img" type="button" data-full="img/case09.png" data-cap="Лендинг под оффер — промо-страница запуска">
+          <img src="img/case09.png" alt="Промо-лендинг казино с оффером и мобильной версией" width="1080" height="1350" loading="lazy">
+        </button>
+        <div class="case-body">
+          <div class="case-tag">Промо-лендинг</div>
+          <h3>Лендинг под оффер</h3>
+          <p>Hero, шаги, прогресс и CTA. Один экран — одна мысль. Mobile-first, грузится за секунду.</p>
+          <ul class="chips"><li>mobile-first</li><li>загрузка за 1 секунду</li><li>A/B-ready</li></ul>
+        </div>
+      </article>
+
+      <article class="case tilt reveal" data-cat="table">
+        <button class="case-img" type="button" data-full="img/case10.png" data-cap="Neo Deck — игральная колода на заказ">
+          <img src="img/case10.png" alt="Neo Deck — веер карт, рубашка и фишки в едином стиле" width="1080" height="1350" loading="lazy">
+        </button>
+        <div class="case-body">
+          <div class="case-tag">Карточная колода</div>
+          <h3>Neo Deck</h3>
+          <p>Колода на заказ: карты, рубашки, фишки и стол в едином стиле проекта. Пипсы, индексы, 3D-переворот.</p>
+          <ul class="chips"><li>колода</li><li>фишки</li><li>3D-флип</li></ul>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- СИСТЕМЫ И КОЛЛАЖИ -->
+<section class="sec sec-tint" id="systems">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="eyebrow">Ещё из работы</div>
+        <h2>Системы и коллажи</h2>
+      </div>
+      <p class="sec-sub">Режимы, UI-кит, карточный стол и общий фронтенд — то, из чего собирается казино целиком.</p>
+    </div>
+    <div class="gal">
+      <button class="gal-it tilt reveal" type="button" data-full="img/modes.png" data-cap="10 игровых режимов">
+        <img src="img/modes.png" alt="10 игровых режимов казино" width="1080" height="1350" loading="lazy">
+        <span>10 режимов</span>
+      </button>
+      <button class="gal-it tilt reveal" type="button" data-full="img/uikit.png" data-cap="UI-кит: палитра, кнопки, инпуты, типографика">
+        <img src="img/uikit.png" alt="UI-кит: палитра, кнопки, инпуты, типографика" width="1080" height="1350" loading="lazy">
+        <span>UI-кит</span>
+      </button>
+      <button class="gal-it tilt reveal" type="button" data-full="img/screens.png" data-cap="Фронтенд: 6 экранов казино">
+        <img src="img/screens.png" alt="Коллаж из шести экранов фронтенда казино" width="1080" height="1350" loading="lazy">
+        <span>Фронтенд, 6 экранов</span>
+      </button>
+      <button class="gal-it tilt reveal" type="button" data-full="img/cards.png" data-cap="Карточный стол и колода">
+        <img src="img/cards.png" alt="Карточный стол с шестью картами" width="1080" height="1350" loading="lazy">
+        <span>Карточный стол</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- УСЛУГИ -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="eyebrow">Что делаем</div>
+        <h2>Услуги</h2>
+      </div>
+      <p class="sec-sub">Можно взять один модуль, можно собрать казино целиком — от математики до лобби.</p>
+    </div>
+    <div class="srv">
+      <article class="srv-it reveal">
+        <div class="srv-n">I</div>
+        <h3>Слоты HTML5</h3>
+        <p>PixiJS и TypeScript: 5×3, кластеры, Megaways, фриспины, bonus buy. RTP и волатильность считаем симулятором.</p>
+      </article>
+      <article class="srv-it reveal">
+        <div class="srv-n">II</div>
+        <h3>Crash и instant-игры</h3>
+        <p>Crash, Mines, Plinko, Dice, колесо. Provably fair, авто-игра, лента ставок в реальном времени.</p>
+      </article>
+      <article class="srv-it reveal">
+        <div class="srv-n">III</div>
+        <h3>Настольные игры</h3>
+        <p>Блэкджек, рулетка, баккара: правила, выплаты, фишки, анимации раздачи и корректная математика.</p>
+      </article>
+      <article class="srv-it reveal">
+        <div class="srv-n">IV</div>
+        <h3>Лобби и фронтенд</h3>
+        <p>Витрина игр, категории, поиск, бейджи, адаптив под мобильные и быстрый старт в один тап.</p>
+      </article>
+      <article class="srv-it reveal">
+        <div class="srv-n">V</div>
+        <h3>Telegram Mini Apps</h3>
+        <p>Игры и бонус-механики внутри Telegram: колесо, миссии, ежедневные серии, вход без установки.</p>
+      </article>
+      <article class="srv-it reveal">
+        <div class="srv-n">VI</div>
+        <h3>Турниры и бэкенд</h3>
+        <p>Лидерборды в реальном времени, призовые фонды, история раундов, WebSocket и API на Node.js и Python.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ПРОЦЕСС + ПОЧЕМУ ВЫГОДНО -->
+<section class="sec sec-dark" id="process">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="eyebrow">Как работаем</div>
+        <h2>Процесс</h2>
+      </div>
+      <p class="sec-sub">Прозрачно и по шагам: объём, сроки и стоимость фиксируются до старта.</p>
+    </div>
+    <ol class="steps">
+      <li class="reveal">
+        <div class="step-n">01</div>
+        <h3>Бриф и смета</h3>
+        <p>Тема, аудитория, референсы, RTP и волатильность. Объём, сроки и стоимость фиксируем до старта.</p>
+      </li>
+      <li class="reveal">
+        <div class="step-n">02</div>
+        <h3>Математика и прототип</h3>
+        <p>Таблица выплат, симуляция RTP и hit rate, играбельный прототип за 7 дней.</p>
+      </li>
+      <li class="reveal">
+        <div class="step-n">03</div>
+        <h3>Продакшен</h3>
+        <p>Механика, графика, звук, сборка под ключ: HTML5-билд для веба и мобильных.</p>
+      </li>
+      <li class="reveal">
+        <div class="step-n">04</div>
+        <h3>Приёмка и передача</h3>
+        <p>Тесты, исходники, документация. Проект остаётся вашим полностью.</p>
+      </li>
+    </ol>
+
+    <div class="why reveal">
+      <h3 class="why-t">Почему с HW GAMING выгодно</h3>
+      <div class="why-g">
+        <div><b>Один человек — дизайн и код.</b> Не нужно нанимать двух специалистов и синхронизировать их между собой.</div>
+        <div><b>Математика до кода.</b> RTP и hit rate проверяются симулятором до первой строчки кода.</div>
+        <div><b>Демо сразу.</b> Играбельный прототип — один HTML-файл, открывается в браузере.</div>
+        <div><b>Исходники у вас.</b> Код, документация и ассеты передаются заказчику.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ДЕМО -->
+<section class="sec" id="demo">
+  <div class="wrap demo">
+    <div class="demo-l reveal">
+      <div class="eyebrow">Живое демо</div>
+      <h2>Посмотрите вживую</h2>
+      <p class="sec-sub">Демо-казино целиком — десять режимов в одном файле: слот, crash, рулетка, блэкджек, Mines, Plinko, Dice, колесо, турнир и лобби.</p>
+      <a class="btn btn-gold" href="https://nehtomiss.github.io/hwgaming-demo/" target="_blank" rel="noopener">Открыть демо-казино<span class="arr">↗</span></a>
+    </div>
+    <button class="demo-art tilt reveal" type="button" data-full="img/screens.png" data-cap="Фронтенд казино: 6 экранов">
+      <img src="img/screens.png" alt="Экраны фронтенда казино" width="1080" height="1350" loading="lazy">
+    </button>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="cta-card reveal">
+      <div class="cta-glow" aria-hidden="true"></div>
+      <div class="eyebrow">Обсудим проект</div>
+      <h2 class="cta-h">Напишите в Telegram</h2>
+      <p>Отвечу в течение дня (UTC+3). Расскажите идею — предложу объём, сроки и стоимость. До 31 декабря действует скидка −20% и фиксация цены в договоре.</p>
+      <div class="cta-btns">
+        <a class="btn btn-gold" href="https://t.me/HWLUXE?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82." target="_blank" rel="noopener">@HWLUXE</a>
+        <a class="btn btn-line" href="https://t.me/hwgamingstudio" target="_blank" rel="noopener">Канал с кейсами</a>
+      </div>
+      <ul class="terms">
+        <li>Фиксированная цена</li>
+        <li>Оплата 50/50</li>
+        <li>ИП и договор</li>
+        <li>Удалённо, UTC+3</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="brand brand-sm">
+      <svg class="logo-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="45" height="45" rx="11" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M10.5 15v18M10.5 24h9.5M20 15v18M25 15l4 18 5.5-13.5 5.5 13.5 4-18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-t">HW GAMING</span>
+    </div>
+    <div class="foot-l">
+      <a href="https://t.me/HWLUXE" target="_blank" rel="noopener">@HWLUXE</a>
+      <a href="https://t.me/hwgamingstudio" target="_blank" rel="noopener">t.me/hwgamingstudio</a>
+      <a href="https://nehtomiss.github.io/hwgaming-demo/" target="_blank" rel="noopener">Демо-казино</a>
+    </div>
+    <div class="foot-c">© 2026 HW GAMING</div>
+  </div>
+</footer>
+
+<dialog class="lb" id="lb" aria-label="Просмотр изображения">
+  <button class="lb-x" type="button" aria-label="Закрыть">×</button>
+  <img id="lb-img" src="" alt="">
+  <div class="lb-cap" id="lb-cap"></div>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
