@@ -1,4 +1,4 @@
-"""Скачивает шрифты для сайта-портфолио (Cormorant Garamond + Onest) в web/fonts и генерирует web/fonts.css."""
+"""Скачивает шрифты для сайта-портфолио (Prata + Cormorant Garamond italic + Onest) в web/fonts и генерирует web/fonts.css."""
 import os
 import re
 import urllib.request
@@ -6,7 +6,8 @@ import urllib.request
 BASE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.path.join(BASE, "fonts")
 CSS_OUT = os.path.join(BASE, "fonts.css")
-URL = ("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600"
+URL = ("https://fonts.googleapis.com/css2?family=Prata"
+       "&family=Cormorant+Garamond:ital,wght@1,500;1,600"
        "&family=Onest:wght@400;500;600;700&display=swap")
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36")

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HW GAMING — игры для онлайн-казино под ключ</title>
-<meta name="description" content="HW GAMING — студия разработки игр для iGaming: HTML5-слоты, crash, рулетка, блэкджек, лобби, турниры и Telegram Mini Apps. Новогоднее предложение: −20% на разработку до 31 декабря.">
+<meta name="description" content="HW GAMING — студия разработки игр для iGaming: HTML5-слоты, crash, рулетка, блэкджек, лобби, турниры и Telegram Mini Apps. Математика, дизайн и код под ключ. Новогоднее предложение: −20% на разработку до 31 декабря.">
 <meta property="og:title" content="HW GAMING — игры для онлайн-казино под ключ">
 <meta property="og:description" content="Слоты, crash, столы, лобби, турниры и Telegram Mini Apps. От идеи до играбельного прототипа за 7 дней.">
 <meta property="og:type" content="website">
@@ -15,38 +15,43 @@
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js');</script>
-<noscript><style>.pre{display:none}.reveal{opacity:1;transform:none}.ch{opacity:1;transform:none}</style></noscript>
+<noscript><style>.pre{display:none}.reveal{opacity:1;transform:none}.ch{opacity:1;transform:none}.faq-a{grid-template-rows:1fr}</style></noscript>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F8E8BE"/><stop offset=".45" stop-color="#D4AF6A"/><stop offset="1" stop-color="#9A7B3F"/></linearGradient></defs></svg>
 
 <!-- прелоадер: занавес с логотипом -->
 <div class="pre" id="pre" aria-hidden="true">
+  <div class="pre-c pre-l"></div>
+  <div class="pre-c pre-r"></div>
   <div class="pre-in">
-    <svg class="pre-logo" viewBox="0 0 48 48" fill="none">
-      <rect class="pl-frame" x="1.5" y="1.5" width="45" height="45" rx="11" stroke="currentColor" stroke-width="1.6"/>
-      <path class="pl-hw" d="M10.5 15v18M10.5 24h9.5M20 15v18M25 15l4 18 5.5-13.5 5.5 13.5 4-18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <svg class="pre-logo" viewBox="0 0 64 64" fill="none">
+      <path class="pl-frame" d="M14 2h36l12 12v36L50 62H14L2 50V14z" stroke="url(#lgA)" stroke-width="1.6"/>
+      <path class="pl-in" d="M17.5 7.5h29l10 10v29l-10 10h-29l-10-10v-29z" stroke="currentColor" stroke-width=".8" opacity=".55"/>
+      <path class="pl-hw" d="M16.5 19v26M16.5 32h10.5M27 19v26M33 19l4.5 26 6-19 6 19 4.5-26" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="pl-gem" d="M32 8.6l1.8 2.6L32 13.8l-1.8-2.6zM32 50.2l1.8 2.6L32 55.4l-1.8-2.6z" fill="currentColor"/>
     </svg>
     <div class="pre-name">HW GAMING</div>
     <div class="pre-line"><i></i></div>
   </div>
 </div>
 
-<div class="spot" id="spot" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="frame" aria-hidden="true"></div>
+<canvas class="fx" id="fx" aria-hidden="true"></canvas>
 
 <header class="hdr" id="hdr">
   <div class="wrap hdr-in">
     <a class="brand" href="#top" aria-label="HW GAMING — наверх">
-      <svg class="logo-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-        <rect x="1.5" y="1.5" width="45" height="45" rx="11" stroke="currentColor" stroke-width="1.6"/>
-        <path d="M10.5 15v18M10.5 24h9.5M20 15v18M25 15l4 18 5.5-13.5 5.5 13.5 4-18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
+      <svg class="logo-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M14 2h36l12 12v36L50 62H14L2 50V14z" stroke="url(#lgA)" stroke-width="1.6"/><path d="M17.5 7.5h29l10 10v29l-10 10h-29l-10-10v-29z" stroke="currentColor" stroke-width=".8" opacity=".55"/><path d="M16.5 19v26M16.5 32h10.5M27 19v26" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/><path d="M33 19l4.5 26 6-19 6 19 4.5-26" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 8.6l1.8 2.6L32 13.8l-1.8-2.6zM32 50.2l1.8 2.6L32 55.4l-1.8-2.6z" fill="currentColor"/></svg>
       <span class="brand-t">HW GAMING</span>
     </a>
     <nav class="nav" id="nav" aria-label="Разделы">
       <a href="#cases">Кейсы</a>
       <a href="#services">Услуги</a>
       <a href="#process">Процесс</a>
-      <a href="#demo">Демо</a>
+      <a href="#formats">Форматы</a>
+      <a href="#faq">FAQ</a>
       <a href="#contact">Контакты</a>
     </nav>
     <a class="btn btn-gold btn-sm hdr-cta" href="https://t.me/HWLUXE?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82." target="_blank" rel="noopener">Написать</a>
@@ -60,7 +65,6 @@
 
 <!-- HERO -->
 <section class="hero" id="hero">
-  <canvas class="fx" id="fx" aria-hidden="true"></canvas>
   <div class="hero-glow" aria-hidden="true"></div>
   <div class="wrap hero-in">
     <div class="hero-copy">
@@ -74,9 +78,10 @@
         <a class="btn btn-gold" href="https://nehtomiss.github.io/hwgaming-demo/" target="_blank" rel="noopener">Открыть демо-казино<span class="arr">↗</span></a>
         <a class="btn btn-line" href="#contact">Обсудить проект</a>
       </div>
-      <a class="ny-pill" href="#ny"><i></i>Новогоднее предложение: −20% на разработку до 31 декабря</a>
+      <a class="ny-pill" href="#ny"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2v20M4 6.5l16 11M20 6.5L4 17.5"/><path d="M12 5l-2.2-2M12 5l2.2-2M12 19l-2.2 2M12 19l2.2 2M5.8 8.6l-2.9-.4M5.8 8.6l.5-2.8M18.2 15.4l2.9.4M18.2 15.4l-.5 2.8M18.2 8.6l2.9-.4M18.2 8.6l-.5-2.8M5.8 15.4l-2.9.4M5.8 15.4l.5 2.8"/></g></svg><span>Новогоднее предложение: −20% на разработку до 31 декабря</span></a>
     </div>
     <div class="hero-art" id="heroArt" aria-hidden="true">
+      <div class="halo"></div>
       <div class="stage3d" id="stage">
         <div class="ring" id="ring">
           <figure class="rc" style="--i:0"><img src="img/case01.png" alt="" width="1080" height="1350"></figure>
@@ -94,10 +99,10 @@
   </div>
   <div class="wrap">
     <dl class="stats">
-      <div class="stat"><dt><span data-count="3" data-suffix="+">3+</span></dt><dd>года коммерческой разработки в iGaming</dd></div>
-      <div class="stat"><dt><span data-count="10">10</span></dt><dd>игровых режимов — от слота до турнира</dd></div>
-      <div class="stat"><dt><span data-count="10" data-suffix=" млн">10 млн</span></dt><dd>спинов в симуляциях математики</dd></div>
-      <div class="stat"><dt><span data-count="7" data-suffix=" дней">7 дней</span></dt><dd>от идеи до играбельного прототипа</dd></div>
+      <div class="stat"><dt><span data-count="3" data-suffix="+">3+</span></dt><dd>года коммерческой разработки игр для iGaming — слоты, столы, instant и Mini Apps</dd></div>
+      <div class="stat"><dt><span data-count="14">14</span></dt><dd>проектов в портфолио — и ни один не похож на другой</dd></div>
+      <div class="stat"><dt><span data-count="10" data-suffix=" млн">10 млн</span></dt><dd>спинов в симуляциях: RTP и hit rate проверены до старта</dd></div>
+      <div class="stat"><dt><span data-count="100" data-suffix="%">100%</span></dt><dd>клиентов получают исходники — своё казино, а не аренда</dd></div>
     </dl>
   </div>
 </section>
@@ -106,10 +111,10 @@
 <div class="marq" aria-hidden="true">
   <div class="marq-track">
     <div class="marq-grp">
-      <span>HTML5-слоты</span><i>◆</i><span>Crash</span><i>◆</i><span>Рулетка</span><i>◆</i><span>Блэкджек</span><i>◆</i><span>Лобби</span><i>◆</i><span>Турниры</span><i>◆</i><span>Telegram Mini Apps</span><i>◆</i><span>Provably fair</span><i>◆</i>
+      <span>HTML5-слоты</span><i></i><span>Crash</span><i></i><span>Рулетка</span><i></i><span>Блэкджек</span><i></i><span>Лобби</span><i></i><span>Турниры</span><i></i><span>Telegram Mini Apps</span><i></i><span>Provably fair</span><i></i>
     </div>
     <div class="marq-grp">
-      <span>HTML5-слоты</span><i>◆</i><span>Crash</span><i>◆</i><span>Рулетка</span><i>◆</i><span>Блэкджек</span><i>◆</i><span>Лобби</span><i>◆</i><span>Турниры</span><i>◆</i><span>Telegram Mini Apps</span><i>◆</i><span>Provably fair</span><i>◆</i>
+      <span>HTML5-слоты</span><i></i><span>Crash</span><i></i><span>Рулетка</span><i></i><span>Блэкджек</span><i></i><span>Лобби</span><i></i><span>Турниры</span><i></i><span>Telegram Mini Apps</span><i></i><span>Provably fair</span><i></i>
     </div>
   </div>
 </div>
@@ -117,14 +122,21 @@
 <!-- НОВОГОДНЕЕ ПРЕДЛОЖЕНИЕ -->
 <section class="sec ny" id="ny">
   <div class="wrap">
-    <div class="ny-card reveal">
-      <svg class="garland" viewBox="0 0 600 44" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0 4 C90 36 190 36 300 12 S510 36 600 6" fill="none" stroke="rgba(212,175,106,.45)" stroke-width="1.4"/>
-        <circle cx="48" cy="24" r="4.5" style="--d:0s"/><circle cx="118" cy="30" r="4.5" style="--d:.35s"/>
-        <circle cx="188" cy="28" r="4.5" style="--d:.7s"/><circle cx="258" cy="18" r="4.5" style="--d:1.05s"/>
-        <circle cx="330" cy="16" r="4.5" style="--d:1.4s"/><circle cx="398" cy="27" r="4.5" style="--d:1.75s"/>
-        <circle cx="466" cy="30" r="4.5" style="--d:2.1s"/><circle cx="534" cy="22" r="4.5" style="--d:2.45s"/>
-      </svg>
+    <div class="ny-card lux reveal">
+      <svg class="garland" viewBox="0 0 1200 72" preserveAspectRatio="none" aria-hidden="true"><defs>
+      <radialGradient id="glY"><stop offset="0" stop-color="#FFF6DC" stop-opacity=".95"/><stop offset=".35" stop-color="#F6E3B4" stop-opacity=".5"/><stop offset="1" stop-color="#F6E3B4" stop-opacity="0"/></radialGradient>
+      <radialGradient id="glR"><stop offset="0" stop-color="#FFD3D6" stop-opacity=".95"/><stop offset=".35" stop-color="#E7A6AC" stop-opacity=".5"/><stop offset="1" stop-color="#E7A6AC" stop-opacity="0"/></radialGradient>
+      <radialGradient id="glG"><stop offset="0" stop-color="#DDFBEA" stop-opacity=".95"/><stop offset=".35" stop-color="#A6E2BD" stop-opacity=".5"/><stop offset="1" stop-color="#A6E2BD" stop-opacity="0"/></radialGradient>
+    </defs><path d="M0 6 Q300 78 600 12" fill="none" stroke="rgba(212,175,106,.55)" stroke-width="1.6"/><path d="M600 12 Q900 78 1200 6" fill="none" stroke="rgba(212,175,106,.55)" stroke-width="1.6"/><path d="M0 12 Q300 84 600 18" fill="none" stroke="rgba(212,175,106,.2)" stroke-width="1"/><path d="M600 18 Q900 84 1200 12" fill="none" stroke="rgba(212,175,106,.2)" stroke-width="1"/><g class="bulb" style="--d:0.0s"><circle cx="60" cy="24" r="24" fill="url(#glG)"/><rect x="57.4" y="13" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="60" cy="25" r="5.2" fill="#DDFBEA"/><circle cx="58.4" cy="23.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:0.14s"><circle cx="120" cy="34" r="24" fill="url(#glR)"/><rect x="117.4" y="23" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="120" cy="35" r="5.2" fill="#FFD3D6"/><circle cx="118.4" cy="33.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:0.28s"><circle cx="180" cy="41" r="24" fill="url(#glY)"/><rect x="177.4" y="30" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="180" cy="42" r="5.2" fill="#FFF6DC"/><circle cx="178.4" cy="40.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:0.42s"><circle cx="240" cy="46" r="24" fill="url(#glG)"/><rect x="237.4" y="35" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="240" cy="47" r="5.2" fill="#DDFBEA"/><circle cx="238.4" cy="45.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:0.56s"><circle cx="300" cy="48" r="24" fill="url(#glR)"/><rect x="297.4" y="37" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="300" cy="49" r="5.2" fill="#FFD3D6"/><circle cx="298.4" cy="47.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:0.7s"><circle cx="360" cy="46" r="24" fill="url(#glY)"/><rect x="357.4" y="35" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="360" cy="47" r="5.2" fill="#FFF6DC"/><circle cx="358.4" cy="45.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:0.84s"><circle cx="420" cy="41" r="24" fill="url(#glG)"/><rect x="417.4" y="30" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="420" cy="42" r="5.2" fill="#DDFBEA"/><circle cx="418.4" cy="40.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:0.98s"><circle cx="480" cy="34" r="24" fill="url(#glR)"/><rect x="477.4" y="23" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="480" cy="35" r="5.2" fill="#FFD3D6"/><circle cx="478.4" cy="33.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:1.12s"><circle cx="540" cy="24" r="24" fill="url(#glY)"/><rect x="537.4" y="13" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="540" cy="25" r="5.2" fill="#FFF6DC"/><circle cx="538.4" cy="23.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:1.26s"><circle cx="660" cy="29" r="24" fill="url(#glG)"/><rect x="657.4" y="18" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="660" cy="30" r="5.2" fill="#DDFBEA"/><circle cx="658.4" cy="28.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:1.4s"><circle cx="720" cy="38" r="24" fill="url(#glY)"/><rect x="717.4" y="27" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="720" cy="39" r="5.2" fill="#FFF6DC"/><circle cx="718.4" cy="37.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:1.54s"><circle cx="780" cy="44" r="24" fill="url(#glR)"/><rect x="777.4" y="33" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="780" cy="45" r="5.2" fill="#FFD3D6"/><circle cx="778.4" cy="43.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:1.68s"><circle cx="840" cy="47" r="24" fill="url(#glG)"/><rect x="837.4" y="36" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="840" cy="48" r="5.2" fill="#DDFBEA"/><circle cx="838.4" cy="46.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:1.82s"><circle cx="900" cy="48" r="24" fill="url(#glY)"/><rect x="897.4" y="37" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="900" cy="49" r="5.2" fill="#FFF6DC"/><circle cx="898.4" cy="47.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:1.96s"><circle cx="960" cy="47" r="24" fill="url(#glR)"/><rect x="957.4" y="36" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="960" cy="48" r="5.2" fill="#FFD3D6"/><circle cx="958.4" cy="46.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:2.1s"><circle cx="1020" cy="44" r="24" fill="url(#glG)"/><rect x="1017.4" y="33" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="1020" cy="45" r="5.2" fill="#DDFBEA"/><circle cx="1018.4" cy="43.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:2.24s"><circle cx="1080" cy="38" r="24" fill="url(#glY)"/><rect x="1077.4" y="27" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="1080" cy="39" r="5.2" fill="#FFF6DC"/><circle cx="1078.4" cy="37.4" r="1.5" fill="#fff" opacity=".85"/></g><g class="bulb" style="--d:2.38s"><circle cx="1140" cy="29" r="24" fill="url(#glR)"/><rect x="1137.4" y="18" width="5.2" height="5" rx="1.2" fill="#8C6D3A"/><circle cx="1140" cy="30" r="5.2" fill="#FFD3D6"/><circle cx="1138.4" cy="28.4" r="1.5" fill="#fff" opacity=".85"/></g></svg>
+      <div class="ny-stamp" aria-hidden="true">
+        <svg viewBox="0 0 160 160">
+          <defs><path id="stCirc" d="M80,80 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs>
+          <circle cx="80" cy="80" r="78" fill="rgba(7,10,9,.55)" stroke="rgba(212,175,106,.55)" stroke-width="1"/>
+          <g class="st-spin"><text class="st-t"><textPath href="#stCirc" startOffset="0">НОВОГОДНЕЕ ПРЕДЛОЖЕНИЕ • ДО 31 ДЕКАБРЯ • НОВОГОДНЕЕ ПРЕДЛОЖЕНИЕ • ДО 31 ДЕКАБРЯ • </textPath></text></g>
+          <circle cx="80" cy="80" r="42" fill="rgba(212,175,106,.1)" stroke="rgba(212,175,106,.5)" stroke-width="1" stroke-dasharray="2 5"/>
+          <text x="80" y="89" text-anchor="middle" class="st-num">−20%</text>
+        </svg>
+      </div>
       <div class="ny-in">
         <div class="ny-copy">
           <div class="eyebrow">Новогоднее предложение</div>
@@ -155,13 +167,14 @@
 
 <!-- КЕЙСЫ -->
 <section class="sec" id="cases">
+  <div class="wm" aria-hidden="true" data-par="-0.12">Portfolio</div>
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
         <div class="eyebrow">Портфолио, 2025—2026</div>
         <h2>Кейсы</h2>
       </div>
-      <p class="sec-sub">Десять проектов в разных жанрах и стилях. У каждого своя механика, математика и визуальный язык — от египетского слота до карточной колоды.</p>
+      <p class="sec-sub">Четырнадцать проектов в разных жанрах и стилях — от египетского слота и киберпанка до суми-э и швейцарского минимализма. У каждого своя механика, математика и визуальный язык.</p>
     </div>
 
     <div class="filters reveal" role="group" aria-label="Фильтр кейсов">
@@ -296,9 +309,60 @@
         </div>
       </article>
 
+
+      <article class="case tilt reveal" data-cat="slot">
+        <button class="case-img" type="button" data-full="img/case11.png" data-cap="Neon District — киберпанк-слот">
+          <img src="img/case11.png" alt="Neon District — киберпанк-слот с неоновой графикой" width="1080" height="1350" loading="lazy">
+        </button>
+        <div class="case-body">
+          <div class="case-tag">Слот, киберпанк</div>
+          <h3>Neon District</h3>
+          <p>Каскадные барабаны, множители до ×50 и неоновая графика. Ночной город в каждом спине.</p>
+          <ul class="chips"><li>каскад</li><li>×50</li><li>WebGL</li></ul>
+        </div>
+      </article>
+
+      <article class="case tilt reveal" data-cat="slot">
+        <button class="case-img" type="button" data-full="img/case12.png" data-cap="Less is More — минималистичный слот">
+          <img src="img/case12.png" alt="Less is More — минималистичный типографический слот" width="1080" height="1350" loading="lazy">
+        </button>
+        <div class="case-body">
+          <div class="case-tag">Слот, минимализм</div>
+          <h3>Less is More</h3>
+          <p>Три ряда, пять барабанов, ноль лишних пикселей. Типографика вместо графики.</p>
+          <ul class="chips"><li>5×3</li><li>20 линий</li><li>шрифтовой слот</li></ul>
+        </div>
+      </article>
+
+      <article class="case tilt reveal" data-cat="slot">
+        <button class="case-img" type="button" data-full="img/case13.png" data-cap="Koi — слот в эстетике суми-э">
+          <img src="img/case13.png" alt="Koi — слот в японской эстетике суми-э" width="1080" height="1350" loading="lazy">
+        </button>
+        <div class="case-body">
+          <div class="case-tag">Слот, суми-э</div>
+          <h3>Koi</h3>
+          <p>Тушь, бумага и красное солнце. Три барабана, девять линий, спокойный ритм.</p>
+          <ul class="chips"><li>3×3</li><li>9 линий</li><li>суми-э</li></ul>
+        </div>
+      </article>
+
+      <article class="case tilt reveal" data-cat="slot">
+        <button class="case-img" type="button" data-full="img/case14.png" data-cap="Orbit — космический слот">
+          <img src="img/case14.png" alt="Orbit — космический слот с каскадами" width="1080" height="1350" loading="lazy">
+        </button>
+        <div class="case-body">
+          <div class="case-tag">Слот, космос</div>
+          <h3>Orbit</h3>
+          <p>Каскады, планеты и ракеты. Множители до ×100 и гравитация выигрыша.</p>
+          <ul class="chips"><li>каскад</li><li>×100</li><li>5×3</li></ul>
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
+
+<div class="orn" aria-hidden="true"><i></i><b>◆</b><i></i></div>
 
 <!-- СИСТЕМЫ И КОЛЛАЖИ -->
 <section class="sec sec-tint" id="systems">
@@ -333,6 +397,7 @@
 
 <!-- УСЛУГИ -->
 <section class="sec" id="services">
+  <div class="wm wm-r" aria-hidden="true" data-par="0.12">Services</div>
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
@@ -343,41 +408,94 @@
     </div>
     <div class="srv">
       <article class="srv-it reveal">
-        <div class="srv-n">I</div>
+        <div class="srv-ico" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><clipPath id="srvC"><rect x="7" y="9" width="10" height="30"/><rect x="19" y="9" width="10" height="30"/><rect x="31" y="9" width="10" height="30"/></clipPath><rect x="6" y="8" width="36" height="32" rx="6"/><path d="M18 8v32M30 8v32"/><g clip-path="url(#srvC)"><g class="reel r1"><circle cx="12" cy="8" r="2"/><path d="M12 15.5l2.5 2.5-2.5 2.5-2.5-2.5z"/><circle cx="12" cy="28" r="2"/><path d="M12 35.5l2.5 2.5-2.5 2.5-2.5-2.5z"/></g><g class="reel r2"><path d="M24 5.5l2.5 2.5-2.5 2.5-2.5-2.5z"/><circle cx="24" cy="18" r="2"/><path d="M24 25.5l2.5 2.5-2.5 2.5-2.5-2.5z"/><circle cx="24" cy="38" r="2"/></g><g class="reel r3"><circle cx="36" cy="8" r="2"/><path d="M36 15.5l2.5 2.5-2.5 2.5-2.5-2.5z"/><circle cx="36" cy="28" r="2"/><path d="M36 35.5l2.5 2.5-2.5 2.5-2.5-2.5z"/></g></g></svg>
+        </div>
         <h3>Слоты HTML5</h3>
         <p>PixiJS и TypeScript: 5×3, кластеры, Megaways, фриспины, bonus buy. RTP и волатильность считаем симулятором.</p>
+        <div class="srv-n">I</div>
       </article>
       <article class="srv-it reveal">
-        <div class="srv-n">II</div>
+        <div class="srv-ico" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6v36h36"/><path class="cr-line" d="M9 36c6 0 9-3 13-9s7-11 15-14"/><circle class="cr-dot" cx="37" cy="13" r="2.4" fill="currentColor" stroke="none"/><path class="cr-arrow" d="M32 9l5 4-6 1"/></svg>
+        </div>
         <h3>Crash и instant-игры</h3>
         <p>Crash, Mines, Plinko, Dice, колесо. Provably fair, авто-игра, лента ставок в реальном времени.</p>
+        <div class="srv-n">II</div>
       </article>
       <article class="srv-it reveal">
-        <div class="srv-n">III</div>
+        <div class="srv-ico" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g class="card-a"><rect x="10" y="9" width="16" height="24" rx="2.5"/><path d="M18 15.5l3 3-3 3-3-3z" fill="currentColor" stroke="none"/></g><g class="card-b"><rect x="21" y="14" width="16" height="24" rx="2.5"/><path d="M29 20v8M25 24h8"/></g></svg>
+        </div>
         <h3>Настольные игры</h3>
         <p>Блэкджек, рулетка, баккара: правила, выплаты, фишки, анимации раздачи и корректная математика.</p>
+        <div class="srv-n">III</div>
       </article>
       <article class="srv-it reveal">
-        <div class="srv-n">IV</div>
+        <div class="srv-ico" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="9" width="36" height="30" rx="5"/><path d="M6 18h36M14 9v9"/><g class="tile t1"><rect x="11" y="23" width="9" height="10" rx="2"/></g><g class="tile t2"><rect x="23" y="23" width="6" height="4" rx="1.5"/></g><g class="tile t3"><rect x="31" y="23" width="6" height="4" rx="1.5"/></g><g class="tile t4"><rect x="23" y="29" width="14" height="4" rx="1.5"/></g></svg>
+        </div>
         <h3>Лобби и фронтенд</h3>
         <p>Витрина игр, категории, поиск, бейджи, адаптив под мобильные и быстрый старт в один тап.</p>
+        <div class="srv-n">IV</div>
       </article>
       <article class="srv-it reveal">
-        <div class="srv-n">V</div>
+        <div class="srv-ico" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="tg-path" d="M8 34c8 4 17 1 23-8s8-12 10-15" stroke-dasharray="3 4" opacity=".5"/><g class="tg-plane"><path d="M42 8L6 22l13 5 4 12z"/><path d="M19 27l9 6 14-25"/></g></svg>
+        </div>
         <h3>Telegram Mini Apps</h3>
         <p>Игры и бонус-механики внутри Telegram: колесо, миссии, ежедневные серии, вход без установки.</p>
+        <div class="srv-n">V</div>
       </article>
       <article class="srv-it reveal">
-        <div class="srv-n">VI</div>
+        <div class="srv-ico" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 40h36"/><g class="bars"><rect class="bar b1" x="10" y="24" width="6" height="16" rx="1.5"/><rect class="bar b2" x="19" y="18" width="6" height="22" rx="1.5"/><rect class="bar b3" x="28" y="12" width="6" height="28" rx="1.5"/><rect class="bar b4" x="37" y="6" width="5" height="34" rx="1.5"/></g></svg>
+        </div>
         <h3>Турниры и бэкенд</h3>
         <p>Лидерборды в реальном времени, призовые фонды, история раундов, WebSocket и API на Node.js и Python.</p>
+        <div class="srv-n">VI</div>
       </article>
     </div>
   </div>
 </section>
 
+<!-- О СТУДИИ -->
+<section class="sec sec-dark" id="about">
+  <div class="wrap about">
+    <div class="about-copy reveal">
+      <div class="eyebrow">О студии</div>
+      <h2>Дизайн и математика <em>в одних руках</em></h2>
+      <p class="about-p">HW GAMING — независимая студия разработки игр для iGaming. За проектом стоит один человек: так не теряется время на согласования между дизайнером, математиком и разработчиком — и не размывается ответственность за результат.</p>
+      <p class="about-p">Сначала считается математика и проверяется симулятором, затем собирается играбельный прототип, и только потом — графика и продакшен. Поэтому RTP, волатильность и баланс соответствуют тому, что обещано в брифе.</p>
+      <ul class="about-pts">
+        <li><b>Фиксированная смета.</b> Цена и объём — в договоре до старта работ.</li>
+        <li><b>Исходники у заказчика.</b> Код, ассеты и документация передаются вам.</li>
+        <li><b>Честная математика.</b> RTP и hit rate подтверждаются симуляцией на миллионах спинов.</li>
+      </ul>
+    </div>
+    <aside class="passport reveal" aria-label="Основатель студии">
+      <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+      <div class="pp-mark">
+        <svg class="logo-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M14 2h36l12 12v36L50 62H14L2 50V14z" stroke="url(#lgA)" stroke-width="1.6"/><path d="M17.5 7.5h29l10 10v29l-10 10h-29l-10-10v-29z" stroke="currentColor" stroke-width=".8" opacity=".55"/><path d="M16.5 19v26M16.5 32h10.5M27 19v26" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/><path d="M33 19l4.5 26 6-19 6 19 4.5-26" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 8.6l1.8 2.6L32 13.8l-1.8-2.6zM32 50.2l1.8 2.6L32 55.4l-1.8-2.6z" fill="currentColor"/></svg>
+      </div>
+      <div class="pp-name">Илья</div>
+      <div class="pp-role">Основатель HW GAMING · Game Designer &amp; Full-stack разработчик</div>
+      <dl class="pp-facts">
+        <div><dt>2 года</dt><dd>слотовый геймдизайн: математика, paytable, бонус-механики</dd></div>
+        <div><dt>1,5 года</dt><dd>фронтенд: PixiJS, TypeScript, Canvas, WebGL</dd></div>
+        <div><dt>10 млн</dt><dd>спинов в симуляциях RTP и hit rate</dd></div>
+        <div><dt>UTC+3</dt><dd>Россия, удалённо, работаем по ИП и договору</dd></div>
+      </dl>
+      <div class="pp-links">
+        <a class="btn btn-gold btn-sm" href="https://t.me/HWLUXE" target="_blank" rel="noopener">@HWLUXE</a>
+        <a class="btn btn-line btn-sm" href="https://t.me/hwgamingstudio" target="_blank" rel="noopener">Канал</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
 <!-- ПРОЦЕСС + ПОЧЕМУ ВЫГОДНО -->
-<section class="sec sec-dark" id="process">
+<section class="sec" id="process">
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
@@ -409,7 +527,7 @@
       </li>
     </ol>
 
-    <div class="why reveal">
+    <div class="why lux reveal">
       <h3 class="why-t">Почему с HW GAMING выгодно</h3>
       <div class="why-g">
         <div><b>Один человек — дизайн и код.</b> Не нужно нанимать двух специалистов и синхронизировать их между собой.</div>
@@ -421,8 +539,61 @@
   </div>
 </section>
 
+<div class="orn" aria-hidden="true"><i></i><b>◆</b><i></i></div>
+
+<!-- ФОРМАТЫ -->
+<section class="sec sec-tint" id="formats">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="eyebrow">Форматы работы</div>
+        <h2>Что заказать</h2>
+      </div>
+      <p class="sec-sub">Три способа начать. Смета и сроки фиксируются после брифа, до 31 декабря — со скидкой 20%.</p>
+    </div>
+    <div class="fmts">
+      <article class="fmt reveal">
+        <div class="fmt-n">I</div>
+        <h3>Один модуль</h3>
+        <p>Слот, crash, рулетка, колесо или бонус-механика. Подходит, когда нужна одна сильная игра в существующее казино.</p>
+        <ul class="chips"><li>от 2 недель</li><li>под ключ</li><li>исходники</li></ul>
+      </article>
+      <article class="fmt fmt-main reveal">
+        <div class="fmt-badge">Оптимально для запуска</div>
+        <div class="fmt-n">II</div>
+        <h3>Игра под ключ</h3>
+        <p>Математика, дизайн, фронтенд и бэкенд. Прототип за 7 дней, затем продакшен и передача проекта.</p>
+        <ul class="chips"><li>прототип за 7 дней</li><li>фикс-цена</li><li>договор</li></ul>
+      </article>
+      <article class="fmt reveal">
+        <div class="fmt-n">III</div>
+        <h3>Казино целиком</h3>
+        <p>Набор игр, лобби, турниры, Telegram Mini App и интеграции. Один подрядчик на весь продукт.</p>
+        <ul class="chips"><li>10+ режимов</li><li>лобби и турниры</li><li>один договор</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ТЕХНОЛОГИИ -->
+<section class="sec" id="stack">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="eyebrow">Технологии</div>
+        <h2>Стек</h2>
+      </div>
+      <p class="sec-sub">Без экзотики: то, что быстро работает в браузере, на мобильных и стабильно на сервере.</p>
+    </div>
+    <ul class="stack reveal">
+      <li>PixiJS</li><li>TypeScript</li><li>WebGL</li><li>Canvas 2D</li><li>HTML5</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Next.js</li><li>Node.js</li><li>Express</li><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>WebSocket</li><li>Telegram Bot API</li><li>Telegram Mini Apps</li><li>Docker</li><li>Nginx</li><li>Git</li><li>Figma</li><li>Spine</li><li>Web Audio</li>
+    </ul>
+    <div class="marq marq-rev reveal" aria-hidden="true"><div class="marq-track"><div class="marq-grp"><span>PixiJS</span><i></i><span>TypeScript</span><i></i><span>WebGL</span><i></i><span>Canvas 2D</span><i></i><span>HTML5</span><i></i><span>CSS</span><i></i><span>JavaScript</span><i></i><span>React</span><i></i><span>Next.js</span><i></i><span>Node.js</span><i></i><span>Express</span><i></i><span>Python</span><i></i><span>FastAPI</span><i></i><span>PostgreSQL</span><i></i><span>Redis</span><i></i><span>WebSocket</span><i></i><span>Telegram Bot API</span><i></i><span>Telegram Mini Apps</span><i></i><span>Docker</span><i></i><span>Nginx</span><i></i><span>Git</span><i></i><span>Figma</span><i></i><span>Spine</span><i></i><span>Web Audio</span><i></i></div><div class="marq-grp"><span>PixiJS</span><i></i><span>TypeScript</span><i></i><span>WebGL</span><i></i><span>Canvas 2D</span><i></i><span>HTML5</span><i></i><span>CSS</span><i></i><span>JavaScript</span><i></i><span>React</span><i></i><span>Next.js</span><i></i><span>Node.js</span><i></i><span>Express</span><i></i><span>Python</span><i></i><span>FastAPI</span><i></i><span>PostgreSQL</span><i></i><span>Redis</span><i></i><span>WebSocket</span><i></i><span>Telegram Bot API</span><i></i><span>Telegram Mini Apps</span><i></i><span>Docker</span><i></i><span>Nginx</span><i></i><span>Git</span><i></i><span>Figma</span><i></i><span>Spine</span><i></i><span>Web Audio</span><i></i></div></div></div>
+  </div>
+</section>
+
 <!-- ДЕМО -->
-<section class="sec" id="demo">
+<section class="sec sec-dark" id="demo">
   <div class="wrap demo">
     <div class="demo-l reveal">
       <div class="eyebrow">Живое демо</div>
@@ -436,10 +607,57 @@
   </div>
 </section>
 
+<!-- FAQ -->
+<section class="sec" id="faq">
+  <div class="wrap faq-wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="eyebrow">Вопросы и ответы</div>
+        <h2>FAQ</h2>
+      </div>
+      <p class="sec-sub">Коротко о том, что обычно спрашивают до начала работы.</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-it">
+        <button class="faq-q" type="button" aria-expanded="false"><span>Сколько стоит разработка?</span><i></i></button>
+        <div class="faq-a"><div><p>Зависит от объёма: одна механика или казино целиком. После короткого брифа присылаю смету с фиксированной ценой — она не меняется в процессе. До 31 декабря действует скидка −20%.</p></div></div>
+      </div>
+      <div class="faq-it">
+        <button class="faq-q" type="button" aria-expanded="false"><span>Сколько занимает проект?</span><i></i></button>
+        <div class="faq-a"><div><p>Играбельный прототип — за 7 дней. Полная версия игры — обычно от 2 до 4 недель в зависимости от механики, графики и интеграций. Точный срок прописываем в договоре.</p></div></div>
+      </div>
+      <div class="faq-it">
+        <button class="faq-q" type="button" aria-expanded="false"><span>Как проходит оплата?</span><i></i></button>
+        <div class="faq-a"><div><p>50/50: половина в начале работ, половина после приёмки. Работаем по договору через ИП, безналично.</p></div></div>
+      </div>
+      <div class="faq-it">
+        <button class="faq-q" type="button" aria-expanded="false"><span>Кому принадлежат исходники?</span><i></i></button>
+        <div class="faq-a"><div><p>Заказчику. После оплаты передаю код, ассеты и документацию — проект можно развивать своей командой.</p></div></div>
+      </div>
+      <div class="faq-it">
+        <button class="faq-q" type="button" aria-expanded="false"><span>Как проверяется честность игры?</span><i></i></button>
+        <div class="faq-a"><div><p>RTP и hit rate считаются симулятором на миллионах спинов до запуска. В instant-играх добавляется provably fair: результат можно проверить по hash и seed.</p></div></div>
+      </div>
+      <div class="faq-it">
+        <button class="faq-q" type="button" aria-expanded="false"><span>Можно доработать существующее казино?</span><i></i></button>
+        <div class="faq-a"><div><p>Да: новая игра в текущем стиле, лобби, турнирная механика, интеграция с вашим бэкендом или правки дизайна.</p></div></div>
+      </div>
+      <div class="faq-it">
+        <button class="faq-q" type="button" aria-expanded="false"><span>Работаете по NDA?</span><i></i></button>
+        <div class="faq-a"><div><p>Да. Подписываем NDA до обсуждения деталей — материалы и идеи остаются конфиденциальными.</p></div></div>
+      </div>
+      <div class="faq-it">
+        <button class="faq-q" type="button" aria-expanded="false"><span>Что нужно, чтобы начать?</span><i></i></button>
+        <div class="faq-a"><div><p>Тема, референсы и желаемый RTP — остальное предложу сам. Напишите в Telegram: <a href="https://t.me/HWLUXE" target="_blank" rel="noopener">@HWLUXE</a>.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- КОНТАКТЫ -->
 <section class="sec" id="contact">
   <div class="wrap">
-    <div class="cta-card reveal">
+    <div class="cta-card lux reveal">
       <div class="cta-glow" aria-hidden="true"></div>
       <div class="eyebrow">Обсудим проект</div>
       <h2 class="cta-h">Напишите в Telegram</h2>
@@ -461,22 +679,49 @@
 </main>
 
 <footer class="foot">
-  <div class="wrap foot-in">
-    <div class="brand brand-sm">
-      <svg class="logo-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-        <rect x="1.5" y="1.5" width="45" height="45" rx="11" stroke="currentColor" stroke-width="1.6"/>
-        <path d="M10.5 15v18M10.5 24h9.5M20 15v18M25 15l4 18 5.5-13.5 5.5 13.5 4-18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <span class="brand-t">HW GAMING</span>
+  <div class="wrap">
+    <div class="quote">
+      <p>И помните: казино всегда выигрывает. <em>Особенно когда оно ваше.</em></p>
+      <span>HW GAMING</span>
     </div>
-    <div class="foot-l">
+  </div>
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="#top" aria-label="HW GAMING — наверх">
+        <svg class="logo-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M14 2h36l12 12v36L50 62H14L2 50V14z" stroke="url(#lgA)" stroke-width="1.6"/><path d="M17.5 7.5h29l10 10v29l-10 10h-29l-10-10v-29z" stroke="currentColor" stroke-width=".8" opacity=".55"/><path d="M16.5 19v26M16.5 32h10.5M27 19v26" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/><path d="M33 19l4.5 26 6-19 6 19 4.5-26" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 8.6l1.8 2.6L32 13.8l-1.8-2.6zM32 50.2l1.8 2.6L32 55.4l-1.8-2.6z" fill="currentColor"/></svg>
+        <span class="brand-t">HW GAMING</span>
+      </a>
+      <p>Студия разработки игр для iGaming. Слоты, crash, столы, лобби, турниры и Telegram Mini Apps — под ключ.</p>
+    </div>
+    <div class="foot-col">
+      <div class="foot-h">Разделы</div>
+      <a href="#cases">Кейсы</a>
+      <a href="#services">Услуги</a>
+      <a href="#process">Процесс</a>
+      <a href="#formats">Форматы</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="foot-col">
+      <div class="foot-h">Контакты</div>
       <a href="https://t.me/HWLUXE" target="_blank" rel="noopener">@HWLUXE</a>
       <a href="https://t.me/hwgamingstudio" target="_blank" rel="noopener">t.me/hwgamingstudio</a>
       <a href="https://nehtomiss.github.io/hwgaming-demo/" target="_blank" rel="noopener">Демо-казино</a>
     </div>
-    <div class="foot-c">© 2026 HW GAMING</div>
+    <div class="foot-col">
+      <div class="foot-h">Условия</div>
+      <span>Договор, ИП</span>
+      <span>Оплата 50/50</span>
+      <span>Исходники заказчику</span>
+      <span>UTC+3, удалённо</span>
+    </div>
+  </div>
+  <div class="wrap foot-bot">
+    <span>© 2026 HW GAMING</span>
+    <span>Принимаем заявки · ответ в течение дня</span>
   </div>
 </footer>
+
+<a class="totop" id="totop" href="#top" aria-label="Наверх"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
 
 <dialog class="lb" id="lb" aria-label="Просмотр изображения">
   <button class="lb-x" type="button" aria-label="Закрыть">×</button>

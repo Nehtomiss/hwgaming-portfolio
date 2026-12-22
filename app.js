@@ -31,17 +31,17 @@
     });
   })();
 
-  /* ---------- прелоадер ---------- */
+  /* ---------- прелоадер: занавес ---------- */
   var pre = document.getElementById('pre');
   var ready = false;
   function finishPre(){
     if (ready) return; ready = true;
-    doc.classList.add('is-ready');
-    if (pre){ pre.classList.add('is-done'); setTimeout(function(){ if (pre && pre.parentNode) pre.parentNode.removeChild(pre); }, 900); }
+    if (pre){ pre.classList.add('is-done'); setTimeout(function(){ if (pre && pre.parentNode) pre.parentNode.removeChild(pre); }, 1500); }
+    setTimeout(function(){ doc.classList.add('is-ready'); }, 420);
   }
   if (reduce){
     if (pre && pre.parentNode) pre.parentNode.removeChild(pre);
-    finishPre();
+    doc.classList.add('is-ready');
   } else {
     var t0 = performance.now();
     var go = function(){ setTimeout(finishPre, Math.max(0, 1150 - (performance.now() - t0))); };
@@ -147,19 +147,6 @@
     }, {passive:true});
   })();
 
-  /* ---------- курсор-спотлайт ---------- */
-  (function spot(){
-    var el = document.getElementById('spot');
-    if (!el || reduce || !fine) return;
-    var x = window.innerWidth / 2, y = window.innerHeight / 2, tx = x, ty = y;
-    window.addEventListener('pointermove', function(e){ tx = e.clientX; ty = e.clientY; }, {passive:true});
-    (function loop(){
-      x += (tx - x) * .12; y += (ty - y) * .12;
-      el.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0)';
-      requestAnimationFrame(loop);
-    })();
-  })();
-
   /* ---------- 3D-наклон карточек ---------- */
   (function tilt(){
     if (reduce || !fine) return;
@@ -238,6 +225,55 @@
       c.d.textContent = pad(d); c.h.textContent = pad(h); c.m.textContent = pad(m); c.s.textContent = pad(Math.floor(ms / 1000));
     }
     upd(); setInterval(upd, 1000);
+  })();
+
+  /* ---------- прогресс скролла, кнопка наверх, параллакс водяных знаков ---------- */
+  (function scrollUI(){
+    var bar = document.getElementById('progress');
+    var top = document.getElementById('totop');
+    var wms = Array.prototype.slice.call(document.querySelectorAll('[data-par]'));
+    var ticking = false;
+    function upd(){
+      ticking = false;
+      var de = document.documentElement;
+      var h = de.scrollHeight - window.innerHeight;
+      var y = window.scrollY;
+      if (bar) bar.style.transform = 'scaleX(' + (h > 0 ? Math.min(1, y / h) : 0).toFixed(4) + ')';
+      if (top) top.classList.toggle('show', y > 700);
+      if (!reduce && wms.length){
+        var vh = window.innerHeight;
+        wms.forEach(function(el){
+          var host = el.parentElement;
+          if (!host) return;
+          var r = host.getBoundingClientRect();
+          var p = (r.top + r.height / 2 - vh / 2) / vh;
+          var sp = parseFloat(el.getAttribute('data-par')) || 0;
+          el.style.transform = 'translate3d(0,' + (p * sp * 420).toFixed(1) + 'px,0)';
+        });
+      }
+    }
+    function on(){ if (!ticking){ ticking = true; requestAnimationFrame(upd); } }
+    window.addEventListener('scroll', on, {passive:true});
+    window.addEventListener('resize', on);
+    upd();
+  })();
+
+  /* ---------- FAQ: аккордеон ---------- */
+  (function faq(){
+    var items = document.querySelectorAll('#faqList .faq-it');
+    if (!items.length) return;
+    items.forEach(function(it){
+      var q = it.querySelector('.faq-q');
+      if (!q) return;
+      q.addEventListener('click', function(){
+        var isOpen = it.classList.contains('open');
+        items.forEach(function(o){
+          o.classList.remove('open');
+          var b = o.querySelector('.faq-q'); if (b) b.setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen){ it.classList.add('open'); q.setAttribute('aria-expanded', 'true'); }
+      });
+    });
   })();
 
   /* ---------- шапка и меню ---------- */
