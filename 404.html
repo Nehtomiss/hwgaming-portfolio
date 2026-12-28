@@ -5,27 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>404 — HW GAMING</title>
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#070A09">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts.css">
 <style>
-  :root{--gold:#D4AF6A;--gold-hi:#F8E8BE;--bg:#070A09;--txt:#DCD4C2}
+  :root{--gold:#e2c27a;--gold-hi:#f7e6bd;--bg:#070A09;--txt:#DCD4C2}
   *{box-sizing:border-box}
-  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(120% 90% at 50% 0%,#15291F 0%,#0B110F 55%,#070A09 100%);color:var(--txt);font-family:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:24px}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(70% 45% at 50% 0%,rgba(226,194,122,.10) 0%,rgba(7,10,9,0) 70%),#070A09;color:var(--txt);font-family:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:24px}
   .box{max-width:560px}
-  .code{font-family:Georgia,"Times New Roman",serif;font-size:clamp(84px,18vw,150px);line-height:1;background:linear-gradient(180deg,var(--gold-hi),#C9A25E);-webkit-background-clip:text;background-clip:text;color:transparent}
-  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(24px,4vw,34px);margin:10px 0 14px;color:#F3EAD3}
+  .logo{width:72px;height:72px;color:var(--gold);display:block;margin:0 auto 18px}
+  .code{font-family:"Prata",Georgia,serif;font-size:clamp(84px,18vw,150px);line-height:1;color:var(--gold-hi)}
+  h1{font-family:"Prata",Georgia,serif;font-weight:400;font-size:clamp(24px,4vw,34px);margin:10px 0 14px;color:#F3ECDD}
   p{margin:0 0 26px;font-size:16px;line-height:1.6;color:#B9B2A0}
-  a.btn{display:inline-block;padding:14px 30px;border-radius:999px;background:linear-gradient(135deg,#F8E8BE,#D4AF6A 55%,#B88F4B);color:#1A1408;font-weight:600;text-decoration:none;letter-spacing:.02em}
-  a.ghost{display:inline-block;margin-left:14px;color:var(--gold-hi);text-decoration:none;font-weight:500}
-  a.ghost:hover{text-decoration:underline}
+  .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  a.btn{display:inline-block;padding:14px 30px;border-radius:999px;background:linear-gradient(180deg,#f0d391,#e2c27a 52%,#c9a45c);color:#1A1408;font-weight:600;text-decoration:none;letter-spacing:.02em}
+  a.ghost{display:inline-block;padding:14px 24px;border-radius:999px;border:1px solid rgba(226,194,122,.45);color:#f7e6bd;text-decoration:none;font-weight:500}
+  a.ghost:hover,a.btn:hover{filter:brightness(1.05)}
+  .flake{width:20px;height:20px;color:var(--gold);display:block;margin:0 auto 14px;opacity:.8}
 </style>
 </head>
 <body>
   <div class="box">
+    <svg class="flake" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2v20M4 6.5l16 11M20 6.5L4 17.5"/><path d="M12 5l-2.2-2M12 5l2.2-2M12 19l-2.2 2M12 19l2.2 2M5.8 8.6l-2.9-.4M5.8 8.6l.5-2.8M18.2 15.4l2.9.4M18.2 15.4l-.5 2.8M18.2 8.6l2.9-.4M18.2 8.6l-.5-2.8M5.8 15.4l-2.9.4M5.8 15.4l.5 2.8"/></g></svg>
     <div class="code">404</div>
     <h1>Страница не найдена</h1>
-    <p>Возможно, ссылка устарела или в адресе опечатка. Загляните на главную — там услуги, цены и кейсы.</p>
-    <a class="btn" href="/hwgaming-portfolio/">На главную</a>
-    <a class="ghost" href="https://t.me/HWLUXE" target="_blank" rel="noopener">Написать в Telegram</a>
+    <p>Возможно, ссылка устарела или в адресе опечатка. Загляните на главную — там услуги, цены, работы и демо-казино.</p>
+    <div class="btns">
+      <a class="btn" href="/hwgaming-portfolio/">На главную</a>
+      <a class="ghost" href="https://t.me/HWLUXE" target="_blank" rel="noopener">Написать в Telegram</a>
+    </div>
   </div>
 </body>
 </html>
