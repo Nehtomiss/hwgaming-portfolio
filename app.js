@@ -172,6 +172,7 @@
         nav.classList.toggle('open', open);
         burger.setAttribute('aria-expanded', open ? 'true' : 'false');
         document.body.style.overflow = open ? 'hidden' : '';
+        document.body.classList.toggle('menu-open', open);
         if (main) main.inert = open;
         if (foot) foot.inert = open;
       };

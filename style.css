@@ -361,6 +361,7 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(38px,5.2vw,68px);lin
 /* ---------- кнопка наверх ---------- */
 .totop{position:fixed;right:22px;bottom:22px;z-index:65;width:48px;height:48px;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(226,194,122,.55);background:rgba(7,10,9,.86);color:var(--gold-hi);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .35s,transform .35s var(--ease),border-color .25s,background .25s}
 .totop.show{opacity:1;transform:none;pointer-events:auto}
+body.menu-open .totop{opacity:0;pointer-events:none}
 .totop:hover{border-color:var(--gold);background:rgba(226,194,122,.14)}
 .totop svg{width:20px;height:20px}
 
